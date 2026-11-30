@@ -5,7 +5,7 @@
 금융결제원·NICE평가정보에서 인증·조회·납부 화면과 공통 UI를 구축하고 운영했습니다.
 HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 조작·초점 이동·표·모달·고대비를 구현 단계에서 함께 검수합니다.
 
-[포트폴리오](https://kwakminsang.notion.site/overview) · [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com) · [010-9816-9939](tel:01098169939)
+[노션 포트폴리오](https://kwakminsang.notion.site/overview) · [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com) · [010-9816-9939](tel:01098169939)
 
 <br />
 
