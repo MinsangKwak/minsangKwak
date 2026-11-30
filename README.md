@@ -57,20 +57,20 @@ HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 
 
 ## 개인 프로젝트
 
-실무의 접근성·퍼블리싱 경험을 화면 밖의 서버·데이터·운영까지 연결해 보는 프로젝트입니다.
+실무의 접근성 검수 경험을 도구로 만들고, 퍼블리싱 경험을 서버·데이터·운영까지 연결해 보는 프로젝트입니다.
 
-### [neighbo](https://github.com/MinsangKwak/neighbo) · 접근성을 갖춘 입력·대화상자와 실시간 거래
+### [A11y Lens](https://a11y-lens.minsangkwak.com/) · 접근성 검수의 왕복을 줄이는 웹 검사 도구
 
-상품 탐색부터 채팅 약속, 거래 내역까지 이어지는 동네 중고거래 서비스입니다.
+납품받은 화면의 명암비·접근성 문제를 찾아 수정 요청서를 만들고, 수정본을 다시 검사해 같은 자리가 고쳐졌는지 대조합니다. 금융 화면과 외주 산출물을 검수하며 반복하던 일을 제품으로 옮겼습니다.
 
-- 공통 Field가 레이블·도움말·오류를 연결하고, 첫 오류와 경로 이동 후 제목으로 초점을 안내합니다. 네이티브 Dialog와 상태 알림을 공통화했습니다.
-- 디자인 토큰으로 색상·간격·터치 영역을 관리하고, 명도 대비와 보이는 레이블·접근 가능한 이름의 관계를 브라우저에서 검사합니다.
-- 방별 메시지 번호로 순서·누락을 확인하고, 유니크 제약·행 잠금으로 중복 요청과 경합을 제어합니다.
-- 최종 CI에서 단위·통합·컴포넌트 571개와 E2E 19개가 통과했습니다.
+- 기준 미달 자리마다 선택자·측정값·기준과 추천색을 보여 주고, 수정본은 개선 확인·계속 확인·신규 발견으로 나눕니다. 판정 엔진은 TypeScript로 만들어 웹과 명령줄 도구가 함께 씁니다.
+- 그림·그라데이션 위의 글자처럼 배경을 정할 수 없는 자리는 추정하지 않고 "판정 불가"로 표시하며, 자동으로 판단할 수 없는 항목은 수동 점검표로 넘깁니다.
+- 검사 대상 문서는 샌드박스 프레임에서 해석하고 스크립트를 실행하지 않습니다. 서버 API는 OpenAPI 3.1로 문서화하고 문서와 서버가 어긋나면 실패하는 테스트로 대조합니다.
+- 2026.11.30 기준 웹 테스트 188건이 통과했습니다. 12월 둘째 주 정식 공개를 목표로 다듬고 있습니다.
 
-`Next.js` `React` `TypeScript` `TanStack Query` `Express` `PostgreSQL` `Prisma` `Socket.IO` `Zod`
+`TypeScript` `axe-core` `Cloudflare Workers` `Supabase` `OpenAPI 3.1` `Playwright`
 
-[서비스](https://neighbo-liart.vercel.app/) · [API 문서](https://neighbo-liart.vercel.app/node-swagger) · [소스](https://github.com/MinsangKwak/neighbo)
+[서비스](https://a11y-lens.minsangkwak.com/) · [만든 방식](https://a11y-lens.minsangkwak.com/about/) · [API 문서](https://a11y-lens.minsangkwak.com/developers/) · 소스는 공개 준비 중
 
 ### [대한민국 조간](https://github.com/MinsangKwak/korea-jogan) · 출처까지 읽히는 데이터 신문과 발행 자동화
 
@@ -95,6 +95,32 @@ HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 
 `Java 17` `Spring Boot` `Thymeleaf` `JUnit` `MockMvc` `Playwright`
 
 [웹 실습](https://spring-mvc-k14y.onrender.com/) · [API 문서](https://spring-mvc-k14y.onrender.com/java-swagger) · [소스](https://github.com/MinsangKwak/spring-mvc)
+
+### [neighbo](https://github.com/MinsangKwak/neighbo) · 접근성을 갖춘 입력·대화상자와 실시간 거래
+
+상품 탐색부터 채팅 약속, 거래 내역까지 이어지는 동네 중고거래 서비스입니다.
+
+- 공통 Field가 레이블·도움말·오류를 연결하고, 첫 오류와 경로 이동 후 제목으로 초점을 안내합니다. 네이티브 Dialog와 상태 알림을 공통화했습니다.
+- 디자인 토큰으로 색상·간격·터치 영역을 관리하고, 명도 대비와 보이는 레이블·접근 가능한 이름의 관계를 브라우저에서 검사합니다.
+- 방별 메시지 번호로 순서·누락을 확인하고, 유니크 제약·행 잠금으로 중복 요청과 경합을 제어합니다.
+- 최종 CI에서 단위·통합·컴포넌트 571개와 E2E 19개가 통과했습니다.
+
+`Next.js` `React` `TypeScript` `TanStack Query` `Express` `PostgreSQL` `Prisma` `Socket.IO` `Zod`
+
+[서비스](https://neighbo-liart.vercel.app/) · [API 문서](https://neighbo-liart.vercel.app/node-swagger) · [소스](https://github.com/MinsangKwak/neighbo)
+
+### [moncamp](https://moncamp.kr/) · 기획부터 운영까지 맡은 실사용 서비스
+
+포켓몬 GO의 정보 탐색을 후보 비교와 배틀 준비로 연결하는 개인 운영 서비스입니다. 기획·디자인·퍼블리싱부터 프론트엔드·API·배포·운영까지 맡았습니다.
+
+- 시맨틱 HTML과 입력 레이블, 검색의 방향키·Enter, 모달의 Escape·초점 복귀를 공통 규칙으로 구현했습니다. 라이트·다크 토큰과 반응형 배치로 긴 이름·작은 화면·표의 가독성을 다뤘습니다.
+- 공유할 URL 조건, 조회 캐시, 적용 전 임시 선택을 나눠 취소해도 기존 덱이 남게 했고, 인증 만료·계정 변경 뒤 늦게 도착한 응답도 처리했습니다.
+- 성능 진단으로 대상을 정해 보스판 데이터를 약 160KB → 28KB, 홈 이미지 3장을 약 444KB → 90KB로 줄였습니다.
+- 주간 활성 사용자가 524명(10/26~11/01)에서 1,057명(11/16~22, GA4)으로 늘었습니다.
+
+`React` `Next.js` `TypeScript` `TanStack Query` `Zustand` `Fastify` `PostgreSQL`
+
+[서비스](https://moncamp.kr/) · 소스는 비공개, [이메일](mailto:minsangwork0821@gmail.com)로 열람 요청
 
 <br>
 
