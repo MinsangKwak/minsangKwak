@@ -1,34 +1,13 @@
 # 곽민상 · Minsang Kwak
 
-**웹 접근성과 공통 UI에 강한 웹 퍼블리셔입니다.**
+**금융권 경험이 있는 UI/FE 개발자입니다.**
 
 금융결제원·NICE평가정보에서 인증·조회·납부 화면과 공통 UI를 구축하고 운영했습니다.
 HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 조작·초점 이동·표·모달·고대비를 구현 단계에서 함께 검수합니다.
 
 [포트폴리오](https://kwakminsang.notion.site/overview) · [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com) · [010-9816-9939](tel:01098169939)
 
-<br>
-
-| 141개 PC 화면 | 21개 화면 단독 구축 | 웹 접근성 심사 통과 |
-| :-- | :-- | :-- |
-| 어카운트인포 PC 개편의 공통 컴포넌트·레이아웃·초기화 구조 설계 | 국세 납부 POS의 사용자·관리자 화면과 UI 가이드, 최종 QA | 운영 중인 금융결제원 홈페이지, 2025년 12월 공식 심사 |
-
-<br>
-
-## 접근성을 이렇게 구현합니다
-
-[KWCAG 2.2](https://www.rra.go.kr/ko/reference/kcsList_view.do?nb_seq=5247&nb_type=6) 검사항목을 실제 UI에 연결한 사례입니다.
-
-| 검사항목 | 구현·검수 사례 |
-| :-- | :-- |
-| 6.1.1 키보드 사용 보장 | 금융 UI의 Tab·Shift+Tab 이동, 검색의 방향키·Enter 선택, 메뉴·모달의 Escape 닫기 |
-| 6.1.2 초점 이동과 표시 | focus-visible 외곽선, 모달 최초 초점과 닫은 뒤 실행 요소로 복귀, 오류·경로 이동 후 제목으로 초점 안내 |
-| 5.3.1 표의 구성 | 어카운트인포·국세 납부 POS에서 caption·th·scope로 제목 셀과 데이터 셀의 관계 구성 |
-| 7.3.2 레이블 제공 | label·for로 입력 이름을 연결하고 aria-describedby로 도움말·오류 설명 제공 |
-| 7.3.1 오류 정정 | 은행 본인확인·Spring MVC·neighbo에서 오류 안내와 입력 상태를 연결하고 수정할 위치로 초점 이동 |
-| 5.4.3 명도 대비 | neighbo 본문 색상 토큰 11개 조합을 4.5:1 기준으로 자동 검사, 국세 납부 POS 고대비 테마 검수 |
-
-<br>
+<br />
 
 ## 경력 · 6년 3개월
 
@@ -48,13 +27,13 @@ HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 
 <sub>- 웹 에이전시 퍼블리싱팀과 IT·교육 기업 개발팀에서 반응형 웹 퍼블리싱과 서비스 화면 개발·운영</sub>
 
 
-<br>
+<br />
 
 ## 개인 프로젝트
 
 금융권 실무는 폐쇄적인 환경이라 Vanilla JavaScript 중심으로 구현하고, <br />
-React·Next.js 같은 라이브러리·프레임워크는 외주와 개인 프로젝트에서 꾸준히 쓰며 익히고 있습니다. <br />
-실무의 접근성 검수 경험을 도구로 만들고, 퍼블리싱 경험을 서버·데이터·운영까지 연결해 봅니다.
+React·Next.js 같은 라이브러리·프레임워크는 외주와 개인 프로젝트에서 꾸준히 쓰며 감을 유지하고 있습니다. <br />
+실무의 접근성 검수 경험을 도구로 만들고, FE개발 경험을 서버·데이터·운영까지 연결해 봅니다.
 
 | 프로젝트 | 집중한 과제 | 주요 구현 |
 | :-- | :-- | :-- |
@@ -152,7 +131,7 @@ React·Next.js 같은 라이브러리·프레임워크는 외주와 개인 프�
 
 [서비스](https://moncamp.kr/) · 소스는 비공개, [이메일](mailto:minsangwork0821@gmail.com)로 열람 요청
 
-<br>
+<br />
 
 ## 기술
 
@@ -165,7 +144,7 @@ React·Next.js 같은 라이브러리·프레임워크는 외주와 개인 프�
 | 검증·배포 | Vitest · Playwright · GitHub Actions · Vercel · Cloudflare |
 | 서버 학습 | Node.js · Express · PostgreSQL · Java · Spring MVC |
 
-<br>
+<br />
 
 ## 일하는 방식
 
