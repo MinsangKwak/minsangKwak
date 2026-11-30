@@ -1,198 +1,119 @@
-# Minsang Kwak · 곽민상
+# 곽민상 · Minsang Kwak
 
-**웹 퍼블리셔 · 프론트엔드 개발자 | 금융 서비스 UI · 웹 접근성 · React·TypeScript**
+**웹 접근성과 공통 UI에 강한 웹 퍼블리셔입니다.**
 
-### 사용하기 쉬운 화면, 이어가기 좋은 코드.
+금융결제원·NICE평가정보에서 인증·조회·납부 화면과 공통 UI를 구축하고 운영했습니다.
+HTML·CSS·JavaScript로 의미 구조와 화면 동작을 만들고, 키보드 조작·초점 이동·표·모달·고대비를 구현 단계에서 함께 검수합니다.
 
-금융 서비스의 복잡한 사용자 흐름을 공통 UI로 구현하고, 웹 접근성을 고려해 화면 동작을 개선해 왔습니다.
-React·Next.js·TypeScript 기반 개인 서비스에서는 설계부터 개발·검증·운영까지 맡으며 사용자 피드백을 반영하고 있습니다.
+[포트폴리오](https://kwakminsang.notion.site/overview) · [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com) · [010-9816-9939](tel:01098169939)
 
-**[📂 포트폴리오](https://kwakminsang.notion.site/overview)** · [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com) · [010-9816-9939](tel:01098169939)
+<br>
 
-| 01 / UI Architecture | 02 / Accessibility | 03 / Build & Operate |
-| --- | --- | --- |
-| 화면과 상태의 공통 규칙을 정리하고, 변경 범위를 고려해 컴포넌트를 구성합니다. | 키보드 조작·포커스 이동·ARIA를 화면 구현 단계부터 고려합니다. | 구현부터 테스트·배포·운영까지 연결하고, 확인된 문제를 개선합니다. |
+| 141개 PC 화면 | 21개 화면 단독 구축 | 웹 접근성 심사 통과 |
+| :-- | :-- | :-- |
+| 어카운트인포 PC 개편의 공통 컴포넌트·레이아웃·초기화 구조 설계 | 국세 납부 POS의 사용자·관리자 화면과 UI 가이드, 최종 QA | 운영 중인 금융결제원 홈페이지, 2025년 12월 공식 심사 |
 
-### 🗺 프로젝트로 보는 경험의 범위
+<br>
 
-금융 UI 구축·운영 경험을 바탕으로 개인 서비스의 상태 관리와 API, 발행 자동화, 추천 알고리즘, 서버 요청·응답 처리까지 구현 범위를 넓혔습니다.
-각 프로젝트에는 해결하려는 문제와 기술 선택의 이유, 구현·검증 과정을 정리했습니다.
+## 접근성을 이렇게 구현합니다
 
-| 프로젝트 | 집중한 경험 | 확인할 내용 |
-| --- | --- | --- |
-| [moncamp](#moncamp) | 서비스 전체 설계·구현·운영 | 기획·화면·API·검증·배포를 연결한 과정 |
-| [대한민국 조간](#korea-jogan) | 반복 업무의 자동화 | 자료·초안 → 검사 → 발행·배포, 실패하면 멈추는 기준과 정정 |
-| [subway-midpoint](#subway-midpoint) | 문제를 계산 로직으로 구현 | 추천 기준, 노선 모델, 최단경로와 React 상태 관리 |
-| [Spring MVC](#spring-mvc) | 백엔드 요청·응답 이해 | 전송 방식별 바인딩, 서버 검증과 오류 응답 비교 |
+[KWCAG 2.2](https://www.rra.go.kr/ko/reference/kcsList_view.do?nb_seq=5247&nb_type=6) 검사항목을 실제 UI에 연결한 사례입니다.
 
-### 💼 Experience
+| 검사항목 | 구현·검수 사례 |
+| :-- | :-- |
+| 6.1.1 키보드 사용 보장 | 금융 UI의 Tab·Shift+Tab 이동, 검색의 방향키·Enter 선택, 메뉴·모달의 Escape 닫기 |
+| 6.1.2 초점 이동과 표시 | focus-visible 외곽선, 모달 최초 초점과 닫은 뒤 실행 요소로 복귀, 오류·경로 이동 후 제목으로 초점 안내 |
+| 5.3.1 표의 구성 | 어카운트인포·국세 납부 POS에서 caption·th·scope로 제목 셀과 데이터 셀의 관계 구성 |
+| 7.3.2 레이블 제공 | label·for로 입력 이름을 연결하고 aria-describedby로 도움말·오류 설명 제공 |
+| 7.3.1 오류 정정 | 은행 본인확인·Spring MVC·neighbo에서 오류 안내와 입력 상태를 연결하고 수정할 위치로 초점 이동 |
+| 5.4.3 명도 대비 | neighbo 본문 색상 토큰 11개 조합을 4.5:1 기준으로 자동 검사, 국세 납부 POS 고대비 테마 검수 |
 
-🏦 **금융결제원 · UX/UI팀** (2025.06 ~ 현재)
-국세 납부 POS 화면 21개와 은행 공동망 본인확인서비스 HTML 7개 화면을 구축하고, 어카운트인포 PC 웹 141개 화면의 UI 산출물을 구현·검토했습니다. 어카운트인포 웹 약 230페이지의 운영을 전담하며, 홈페이지와 대외 서비스 22개의 화면 변경·접근성·QA에 대응합니다. 퀵메뉴의 스크롤 떨림은 위치 계산 방식을 수정해 해결했고, 인증 화면 재진입 오류는 상태·타이머 초기화 로직을 개선했습니다. 금융결제원 홈페이지는 2025년 12월 웹 접근성 공식 심사를 통과했습니다.
+<br>
 
-🔐 **NICE평가정보 · 플랫폼사업실** (2023.05 ~ 2025.05)
-통신 3사·MVNO별로 분리된 인증 흐름을 공통 구조로 정리했습니다. 동적으로 추가된 요소의 이벤트 누락·중복에는 이벤트 위임을 적용하고, 고정 시간 대기 방식은 MutationObserver를 이용한 DOM 변화 감지로 교체했습니다. jQuery 1.8에서 1.10으로의 전환도 서비스 중단 없이 진행했습니다. 웹폰트 로딩을 개선해 당시 Lighthouse 측정에서 LCP를 약 3초에서 1초대로 줄였습니다. 올리미와 카드사 제휴 서비스를 개발·운영했습니다.
+## 경력 · 6년 3개월
 
-📚 **이지 회계사·세무 아카데미 · 프리랜서** (2025.03 ~ 2025.06)
-Next.js·React·TypeScript·Sass로 반응형 교육 웹서비스 UI를 구축했습니다.
+<sub>2026.11.30 기준, 고용보험 자격이력 일 단위 합산</sub>
 
-<sub>어카운트인포는 UI 프로토타입·퍼블리싱 산출물 검토를 마쳤고, 개발·배포는 2027.07 예정입니다.</sub>
+**(주)휴머니아 · 금융결제원 상주** · UX/UI팀 · 2025.06 ~ 현재
 
-📄 **상세 경력 및 프로젝트 자료는 [이메일](mailto:minsangwork0821@gmail.com)로 문의하실 수 있습니다.**
+- 어카운트인포 PC 141개 화면: 조회·선택·동의·전자서명·결과를 공통 단계로 구성하고, Figma 변수를 CSS 디자인 토큰으로 연결했습니다. 스크립트 로드부터 컴포넌트 초기화까지 단일 진입점에서 실행하고 초기화 가드로 이벤트 중복 등록을 막았습니다. (산출물 검토 완료, 2027.07 개발·배포 예정)
+- 은행 공동망 본인확인: 인증수단 선택부터 예외 결과까지 7개 화면을 신규 구축했습니다. 재진입 시 입력값·오류·타이머를 초기화하고 캡차·인증 만료·서비스 점검 상태를 반영했습니다.
+- 국세 납부 POS: 1024×768 무인수납기의 21개 화면과 UI 가이드를 단독 구축했습니다. 진행 상태가 바뀌면 화면 표시와 ARIA 값을 함께 갱신합니다.
+- 운영: 어카운트인포 약 230페이지와 22개 대외 서비스를 전담합니다. 선택상자를 키보드·스크린리더에 대응하는 공통 컴포넌트로 교체하고, 펼침형 표의 상태를 aria-expanded로 전달했습니다.
 
-### 📌 Projects — 서비스 전체 경험에서 기술별 깊이로
+**주식회사 코리아인 · NICE평가정보 상주** · 플랫폼사업실 · 2023.05 ~ 2025.05
 
-실무에서는 공통 UI·웹 접근성·금융 업무의 예외 흐름을 구현했습니다. 개인 프로젝트에서는 문제 정의와 우선순위 설정부터 구현·검증·운영까지 담당했습니다.
-각 프로젝트는 문제의 배경과 해결 방식, 검증 결과를 중심으로 설명합니다.
+- 통신 3사·MVNO 인증 모듈을 공통 단계로 정리하고 상태·이벤트·DOM의 책임을 나눴습니다. 이벤트 위임으로 동적 요소의 이벤트 누락을 줄이고, 고정 시간 대기를 MutationObserver 기반 DOM 감지로 바꿨습니다.
+- jQuery 1.8 → 1.10 전환을 서비스 중단 없이 적용했습니다. 웹폰트를 Pretendard Subset·WOFF2·preload로 정리해 당시 Lighthouse LCP가 약 3초에서 1초대로 줄었습니다.
+- 올리미, 통신사 외부채널, 카드사·자동차 제휴 서비스의 UI를 구축·운영했습니다.
 
----
+**이지 회계사·세무 아카데미 · 프리랜서** · 2025 · 단기 외주
 
-<a id="moncamp"></a>
+- Next.js·React·TypeScript·Sass로 교육 웹서비스의 반응형 UI를 구축했습니다.
 
-#### 01. moncamp — 서비스 하나를 기획부터 운영까지
+<sub>금융기관 프로젝트의 상세 산출물은 공개 가능한 범위를 확인한 뒤 [이메일](mailto:minsangwork0821@gmail.com)로 안내해 드립니다.</sub>
 
-> **사용자가 정보를 찾고, 비교하고, 다음 행동을 정하게 하려면 무엇을 이어야 할까?**
+<br>
 
-**왜 만들었나** — Pokémon GO의 일정·도감·배틀 순위가 여러 곳에 나뉘어 있어 필요한 정보를 비교하기 어려웠습니다. 어떤 포켓몬을 선택하고 육성할지 판단하는 데 필요한 정보를 한곳에서 볼 수 있도록 했습니다. 흩어진 정보를 **보스 탐색 → 후보 비교 → 덱 구성**의 한 흐름으로 묶는 데서 시작했습니다.
+## 개인 프로젝트
 
-**어떻게 풀었나** — 기획·화면·API·검증의 책임을 나눠 구현했습니다. 요구사항이 바뀌었을 때 함께 수정해야 할 부분을 확인하기 위해서입니다.
+실무의 접근성·퍼블리싱 경험을 화면 밖의 서버·데이터·운영까지 연결해 보는 프로젝트입니다.
 
-- **기획·PM** — 사용자 문제, 우선순위, 사용 흐름, WBS, 실험 공개 범위
-- **UX/UI** — 보스 선택을 팝업 안의 임시 상태로 두어, 취소하면 공유 주소와 기존 덱이 그대로 남도록 흐름 구분
-- **프론트엔드·API** — React·TypeScript → Next.js 정적 빌드. 공개 게임 정보는 정적 JSON + TanStack Query, 검색·인증 같은 공유 상태는 Zustand, 공유 조건은 URL로 나누고, 회원 데이터는 Fastify·PostgreSQL과 Google OAuth·PKCE로 분리
-- **QA·운영** — 제보 재현 → 원인 분석·수정 → 회귀 검사 → 배포 화면·API 응답 확인
+### [neighbo](https://github.com/MinsangKwak/neighbo) · 접근성을 갖춘 입력·대화상자와 실시간 거래
 
-**무엇으로 확인했나**
+상품 탐색부터 채팅 약속, 거래 내역까지 이어지는 동네 중고거래 서비스입니다.
 
-| 작업 | 결과 | 근거 |
-| --- | --- | --- |
-| 인증 만료 동시 요청 | 여러 화면이 동시에 401을 받아도 토큰 갱신 요청을 공유하고 원래 요청은 한 번만 재시도 | 회귀 검사 |
-| 권한 재조회 경쟁 | 계정이 바뀐 뒤 도착한 응답은 반영하지 않고, 일시적 통신 실패를 로그아웃으로 처리하지 않음 | 회귀 검사 |
-| React 전환 | 비교한 20개 화면의 글자·구조 차이 0건 | 변경 기록 #104 · 요청 시 제공 |
-| 변경 검토 | PR 330건을 직접 검토·병합하고 리뷰 제안의 채택·반려 근거를 기록 | PR 기록 · 요청 시 제공 |
+- 공통 Field가 레이블·도움말·오류를 연결하고, 첫 오류와 경로 이동 후 제목으로 초점을 안내합니다. 네이티브 Dialog와 상태 알림을 공통화했습니다.
+- 디자인 토큰으로 색상·간격·터치 영역을 관리하고, 명도 대비와 보이는 레이블·접근 가능한 이름의 관계를 브라우저에서 검사합니다.
+- 방별 메시지 번호로 순서·누락을 확인하고, 유니크 제약·행 잠금으로 중복 요청과 경합을 제어합니다.
+- 최종 CI에서 단위·통합·컴포넌트 571개와 E2E 19개가 통과했습니다.
 
-<sub>2026.09.01부터 운영 중입니다. 배포 전 타입·단위·브라우저 검사를 거치고, 데이터에 이상이 있으면 빌드를 막습니다.</sub>
+`Next.js` `React` `TypeScript` `TanStack Query` `Express` `PostgreSQL` `Prisma` `Socket.IO` `Zod`
 
-[Live](https://moncamp.kr/)
+[서비스](https://neighbo-liart.vercel.app/) · [API 문서](https://neighbo-liart.vercel.app/node-swagger) · [소스](https://github.com/MinsangKwak/neighbo)
 
-소스코드는 비공개로 관리합니다. 상세 구현 자료는 [이메일](mailto:minsangwork0821@gmail.com)로 문의하실 수 있습니다.
+### [대한민국 조간](https://github.com/MinsangKwak/korea-jogan) · 출처까지 읽히는 데이터 신문과 발행 자동화
 
----
+정치·법률 용어를 질문과 답으로 풀고, 기사·판결문 원문까지 확인하도록 만든 신문입니다.
 
-<a id="korea-jogan"></a>
+- 프레임워크 없이 HTML·CSS·Vanilla JavaScript로 PC 1,600px 지면과 모바일 요약 배치를 구현했습니다. 키보드 조작·초점 복귀·자동 넘김 일시정지를 지원합니다.
+- Python 검증과 정적 HTML 생성, GitHub Actions 배포를 연결하고, 오늘 호 누락·검사 실패·브랜치 충돌 시에는 공개를 중단합니다.
+- 로컬에서는 통과한 브라우저 검사가 main에서 실패했을 때, ResizeObserver 이후 requestAnimationFrame 갱신 전에 측정하던 문제를 찾아 대기 조건을 보완했습니다.
 
-#### 02. 대한민국 조간 — 매일 반복되는 발행을 자동화하기
+`HTML` `CSS` `Vanilla JS` `Python` `SQLite` `Playwright` `GitHub Actions`
 
-> **매일 자료를 모으고 공개하는 일을 어떤 규칙으로 반복 실행할 수 있을까?**
+[서비스](https://korea-jogan.com/) · [소스](https://github.com/MinsangKwak/korea-jogan)
 
-**왜 만들었나** — 같은 경제 지표라도 집계 기간이나 비교 시점이 다르면 기사별 수치가 달라질 수 있습니다. 같은 날 코스피 기사 두 개가 지난주 하락률을 14.46%와 11.21%로 쓴 적도 있습니다. 집계 시작 시점이 서로 달랐지만, 기사만으로는 그 차이를 파악하기 어려웠습니다. 숫자만 요약하면 독자는 결국 원문을 다시 찾아야 합니다. 그래서 **값 옆에 출처·기준일·집계 조건을 붙이는 것**을 서비스의 중심으로 정했습니다.
+### [Spring MVC](https://github.com/MinsangKwak/spring-mvc) · 요청·검증·응답을 비교하는 웹 실습
 
-**어떻게 풀었나** — 반복 발행 과정에서 누락을 줄이면서도 검증되지 않은 자료가 공개되지 않도록, **발행 조건과 중단 기준**을 먼저 정의했습니다.
+같은 값을 경로·쿼리·폼·JSON으로 보내며 정상·오류 응답의 차이를 비교합니다.
 
-- **00시** — 예약 작업으로 자료를 조사하고 초안을 작성합니다
-- **06시** — GitHub Actions가 오늘 호와 공개 조건을 확인하고, 검사를 통과한 호만 배포합니다
-- **사람이 원문을 대조한 호**는 '편집자 확인'으로 표시하고, 확인하지 못한 호는 자동 발행으로 구분합니다. 사람 이름을 확인자로 적지 않습니다
-- **오늘 호 누락·검사 실패·브랜치 충돌**이 발생하면 발행을 중단합니다. 정정 내용은 변경 전후 값과 수정 이유를 함께 기록합니다
+- 바로가기·제목·main 구조와 네이티브 입력을 쓰고, 서버 검증 실패 시 첫 오류로 초점을 옮기며 처리 상태를 알립니다.
+- 요청 바인딩 6종·HTTP 메서드 4종과 공통 오류 응답을 구성했습니다. 같은 잘못된 입력이 `@RequestParam`과 `@ModelAttribute`에서 다르게 처리되는 규칙을 계약 테스트로 고정했습니다.
+- 최종 CI에서 Java 테스트 53개, Playwright 브라우저 흐름, 512 MB Docker 실행 검사가 통과했습니다.
 
-화면은 프레임워크 없이 HTML·CSS·Vanilla JavaScript로 만들었습니다. 디자인 토큰은 JSON 하나에서 CSS로 생성하고, CI가 둘이 어긋나지 않는지 확인합니다. 상승·하락은 색만이 아니라 기호와 글자로도 구분합니다.
+`Java 17` `Spring Boot` `Thymeleaf` `JUnit` `MockMvc` `Playwright`
 
-**무엇으로 확인했나** — 9개 섹션·17개 시도. 2026.11.09 기준 발행 21개 호, Python 테스트 166개와 브라우저 검사 6종(공개 지면·관리자·CSP·검색·미리보기·일일 발행)을 같은 커밋에서 통과했습니다. 호별 검색용 HTML·RSS·사이트맵을 같은 발행 목록에서 생성합니다.
+[웹 실습](https://spring-mvc-k14y.onrender.com/) · [API 문서](https://spring-mvc-k14y.onrender.com/java-swagger) · [소스](https://github.com/MinsangKwak/spring-mvc)
 
-**원인 추적** — 11월 9일 브라우저 검사 실패로 발행이 멈췄을 때, main에서도 오류가 재현되지만 로컬에서는 통과하는 차이를 확인했습니다. 이를 바탕으로 원인을 데이터보다 검사 실행 시점의 문제로 좁혔습니다. 목록을 펼친 뒤 ResizeObserver → requestAnimationFrame에 따른 화면 갱신이 끝나기 전에 값을 측정하고 있었습니다. 검증 조건은 유지하고 대기 조건을 보완한 뒤 발행을 재개했습니다. 흩어진 문서 32개는 업무·데이터·처리 흐름·변경 영향 기준으로 18개로 합쳤습니다.
+<br>
 
-<sub>자동 검사는 형식과 일부 운영 조건까지만 봅니다. 원문 사실 확인은 사람의 몫으로 분리했습니다. 2026.10.19 시안 공개, 10.20 첫 승인 호, 10.22 도메인 연결.</sub>
-
-[Live](https://korea-jogan.com/) · [Source](https://github.com/MinsangKwak/korea-jogan)
-
----
-
-<a id="subway-midpoint"></a>
-
-#### 03. subway-midpoint — ‘공평한 만남’을 계산 기준으로 바꾸기
-
-> **다른 역에서 출발할 때, 누구에게도 이동 부담이 쏠리지 않게 하려면?**
-
-**왜 만들었나** — 만날 장소를 지도의 가운데로만 정하면, 분기와 환승이 많은 노선을 이용하는 사람에게 이동 부담이 쏠릴 수 있습니다. 그래서 '공평한 중간'을 **가장 오래 걸리는 사람의 예상 시간이 가장 짧은 역**으로 정의했습니다. 후보 A가 20분·44분, 후보 B가 32분·32분이면 합계는 같아도 가장 오래 이동하는 사람의 부담이 작은 B를 먼저 추천합니다.
-
-**어떻게 풀었나**
-
-- **노선 모델** — 역 배열의 순서대로 연결하면 1호선 분기에서 실제로 인접하지 않은 역까지 연결되는 문제가 있었습니다. 역 노드와 운행 구간을 나눠 같은 구간의 이웃만 잇고, 환승은 별도 간선으로 만들었습니다
-- **계산** — 이진 최소 힙 다익스트라. 환승역에서 출발하면 모든 노선을 비용 0으로 시작해 첫 환승 비용이 붙지 않게 했습니다. 후보는 최대 예상 시간 → 전체 합계 → 역 이름순으로 정렬합니다
-- **화면** — 출발역 입력이 바뀌면 이전 결과를 초기화하고, 한글 조합 중 누른 Enter는 역 선택으로 처리하지 않습니다. 지도 SDK가 실패해도 추천 결과는 볼 수 있습니다
-
-**무엇으로 확인했나** — 2026.11.09 기준 Vitest 59개(환승 비용·정렬 규칙·일부 출발지만 닿는 후보 포함)와 Playwright 12개, lint·타입 검사·빌드. 경로 복원에 실패하면 해당 상태를 명시적인 오류로 처리합니다. OpenStreetMap에서 13개 노선·509역(노선별 노드 606개·운행 구간 149개·노선 간선 1,202개·환승 간선 222개)을 다시 생성할 수 있는 데이터 파이프라인.
-
-<sub>이동시간은 평균 속도·환승 5분을 적용한 추정값으로 실제 시각표와 다릅니다. 실제 Kakao 지도 렌더링과 실기기 스크린리더는 검증 범위에 넣지 않았습니다.</sub>
-
-[Live](https://minsangkwak.github.io/subway-midpoint/) · [Source](https://github.com/MinsangKwak/subway-midpoint)
-
----
-
-<a id="spring-mvc"></a>
-
-#### 04. Spring MVC — 화면 밖의 서버 동작 이해하기
-
-> **프론트엔드가 보낸 값은 서버에서 어떻게 읽히고, 왜 오류로 돌아올까?**
-
-**왜 만들었나** — 프론트엔드에서 API를 호출하며 접한 경로·쿼리·폼·JSON 요청이 서버에서 각각 어떻게 바인딩되고 검증되는지 직접 확인하고자 했습니다. 2023년에 작성한 Spring MVC 기초 예제를 확장해 요청부터 응답까지 **한 화면에서 비교하는 실습**으로 구성했습니다.
-
-**어떻게 풀었나**
-
-- **백엔드** — 요청 바인딩 6종, HTTP 메서드 4종, `@Valid` 입력 검증. 오류 응답은 `code`·`message`·`errors`로 통일했습니다
-- **프론트엔드** — 상태 코드와 응답 본문을 그대로 보여 주고, 필드 오류를 입력칸에 연결했습니다. 전송 중 중복 요청은 막고, 시간 초과 뒤에는 다시 요청할 수 있습니다
-- **기존 예제에서 바꾼 점** — 콘솔 출력 테스트를 값·상태 코드 검증으로, `innerHTML` 삽입을 `textContent`로, 공유 변수 증가를 `AtomicLong`으로
-
-**무엇으로 확인했나** — 2026.11.09 기준 JUnit·MockMvc 서버 테스트 44개, Playwright 브라우저 시나리오, GitHub Actions의 빌드·서버·브라우저·Docker 검증. 같은 잘못된 입력(`age=abc`)이 `@RequestParam`과 `@ModelAttribute`에서 다른 예외·오류 코드로 갈리는 규칙을 계약 테스트로 고정했습니다. CI의 브라우저 설치 실패는 Ubuntu 26.04 러너와 Playwright의 비호환으로 좁혀 러너를 고정했습니다.
-
-<sub>HTTP와 서버 연동 기본기를 확인하는 학습 프로젝트입니다. DB·회원·인증·영속 저장은 범위에 넣지 않았습니다. 무료 서버 특성상 한동안 접속이 없으면 첫 화면이 열리는 데 시간이 걸릴 수 있습니다.</sub>
-
-[웹 실습](https://spring-mvc-k14y.onrender.com/) · [Swagger UI](https://spring-mvc-k14y.onrender.com/swagger-ui.html) · [Source](https://github.com/MinsangKwak/spring-mvc)
-
-### 🛠 기술을 사용한 범위
-
-실무의 중심은 UI 구현과 프론트엔드입니다. 서버·데이터·자동화는 개인 서비스에서 활용했고, Spring MVC는 요청·응답을 이해하기 위한 학습 범위로 구분합니다.
-
-| 범위 | 기술 | 적용 경험 |
-| --- | --- | --- |
-| UI · 프론트엔드 | HTML · CSS · JavaScript · TypeScript · React · Next.js · Sass · jQuery | 금융 UI 구축·운영, 반응형 교육 서비스, 개인 서비스 |
-| 공통 UI · 접근성 | Atomic Design · Storybook · KWCAG · ARIA | 컴포넌트·상태 규칙, 키보드 탐색, 포커스 이동·복귀 |
-| 상태 관리 | TanStack Query · Zustand · useReducer | 조회 캐시·공유 상태·URL 조건 분리 |
-| 개인 서비스의 서버 · 데이터 | Node.js · Fastify · Postgres · Python | moncamp의 API·데이터 처리, 대한민국 조간의 발행 처리 |
-| 검증 · 배포 · 운영 | Vitest · Playwright · GitHub Actions · GitHub Pages · Vercel · Cloud Run · Cloudflare | 회귀 검사, 빌드·배포, 운영 오류 대응 |
-| 백엔드 학습 | Java · Spring MVC · JUnit · MockMvc | 요청 바인딩, 서버 검증, 정상·오류 응답 비교 |
-
-### 🧭 How I Work
-
-- **업무 흐름과 데이터부터** — 사용자 흐름·핵심 데이터·처리 단계를 먼저 정리하고, 요구사항과 변경의 영향 범위를 확인한 뒤 구현합니다.
-- **반복은 공통 구조로** — 공통 단계와 화면별 예외를 나누고, UI·상태·이벤트·데이터의 책임을 정해 바꿀 때 확인할 범위를 좁힙니다.
-- **접근성은 처음부터** — 키보드, 포커스, ARIA, 표 구조와 고대비를 초기 마크업에 넣습니다.
-- **원리를 확인하고 선택 이유를 남깁니다** — 새 기술보다 팀이 쓰는 기술의 동작부터 확인합니다. 다익스트라·이진 힙은 직접 구현하고, 요청 바인딩·검증은 단계별로 대조하며, 선택한 구조의 제약과 변경 영향을 문서에 기록합니다.
-- **증상을 좁혀 원인을 찾습니다** — 재현 → 범위 축소 → 수정 → 회귀 검사 → 배포 확인까지 이어 갑니다.
-
-<details>
-<summary>GitHub 활동 · GitAnimals</summary>
-
-### 📊 GitHub Stats
-
-[![MinsangKwak's GitHub stats](https://github-stats-extended.vercel.app/api?username=MinsangKwak&show_icons=true&theme=transparent)](https://github.com/MinsangKwak)
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=MinsangKwak&layout=compact&theme=transparent&hide=html,css,scss)](https://github.com/MinsangKwak)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=MinsangKwak&theme=transparent)](https://github.com/MinsangKwak)
-
-### 🐾 GitAnimals
-
-<a href="https://www.gitanimals.org/">
-  <img src="https://render.gitanimals.org/farms/MinsangKwak" width="600" alt="GitAnimals farm of MinsangKwak"/>
-</a>
-
-</details>
-
----
-
-### Contact
-
-프로젝트 협업이나 상세 경력 자료에 관한 문의는 이메일로 연락해 주세요.
-
-- **이메일:** [minsangwork0821@gmail.com](mailto:minsangwork0821@gmail.com)
-- **휴대폰:** [010-9816-9939](tel:01098169939)
-- **프로젝트 상세:** [Notion Portfolio](https://kwakminsang.notion.site/overview)
+## 기술
+
+| 분야 | 기술 |
+| :-- | :-- |
+| 웹 접근성 | KWCAG · Semantic HTML · ARIA · Keyboard Navigation · Focus Management |
+| 퍼블리싱 | HTML5 · CSS3 · Sass · CSS Custom Properties · Grid/Flexbox · 웹폰트·인쇄 화면 |
+| 공통 UI | Atomic Design · Design Token · Storybook |
+| 프론트엔드 | JavaScript ES6+ · TypeScript · React · Next.js · jQuery |
+| 검증·배포 | Vitest · Playwright · GitHub Actions · Vercel · Cloudflare |
+| 서버 학습 | Node.js · Express · PostgreSQL · Java · Spring MVC |
+
+<br>
+
+## 일하는 방식
+
+- 정상 흐름과 함께 입력 오류·인증 만료·빈 결과·재시도 상태를 먼저 정의합니다.
+- 공통 규칙과 화면별 차이를 나눠, 바꿀 때 확인할 범위를 좁힙니다.
+- 키보드·초점·표 구조·색상 대비는 처음 마크업할 때 넣고 공통 UI와 함께 검수합니다.
+- 재현부터 수정·회귀 검사·배포 확인까지 마무리합니다.
