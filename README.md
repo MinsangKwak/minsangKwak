@@ -12,6 +12,7 @@
 | 프로젝트 | 집중한 과제 | 주요 구현 |
 | :-- | :-- | :-- |
 | [A11y Lens](#a11y-lens) | 접근성 검수의 찾기·수정 요청·재검사 왕복 줄이기 | 명암비·규칙 검사와 수정 전후 대조, 검사 대상 코드 미실행, OpenAPI 문서와 서버 대조 테스트 |
+| [Design Guide](#design-guide) | 같은 UI를 여러 구현 방식으로 비교하기 | 4가지 코드 전환, 테마·명령 팔레트·URL 상태, 접근성·CI 배포 |
 | [대한민국 조간](#대한민국-조간) | 출처를 확인하는 읽기 흐름과 발행 자동화 | PC·모바일 정보 배치, 데이터 검증·발행·복구, 검사 실패 원인 분석 |
 | [Spring MVC](#spring-mvc) | 접근성 UI로 요청·응답 비교 | 시맨틱 HTML·반응형 Grid, 레이블·오류 초점·상태 알림, 계약 테스트 |
 | [moncamp](#moncamp) | 실사용 서비스의 성능·탐색 개선 | 접근성 공통 UI, 데이터·이미지 경량화, 이용 지표·회귀 검사·배포 확인 |
@@ -31,6 +32,22 @@
 `TypeScript` `axe-core` `Cloudflare Workers` `Supabase` `OpenAPI 3.1` `Playwright`
 
 [서비스](https://a11y-lens.minsangkwak.com/) · [만든 방식](https://a11y-lens.minsangkwak.com/about/) · [API 문서](https://a11y-lens.minsangkwak.com/developers/) · 소스는 공개 준비 중
+
+<a id="design-guide"></a>
+
+### [Design Guide](https://design-guide.minsangkwak.com/) · 한 컴포넌트를 네 가지 코드로 보여 주는 UI 가이드
+
+> **만든 이유** · 금융 화면을 퍼블리싱하며 같은 UI를 jQuery·Vanilla JS·React로 여러 번 다시 만들었습니다. 실무에서 참고용으로 쓰던 구현을 한곳에 모아, 화면과 코드를 나란히 비교할 수 있게 공개했습니다.
+
+자주 쓰는 UI 컴포넌트 14종을 화면과 4가지 코드로 정리한 디자인 가이드입니다.
+
+- 컴포넌트마다 React·Vanilla JS·jQuery·Vue 코드를 전환해 비교하고 바로 복사할 수 있습니다.
+- 라이트·다크 테마, ⌘K 명령 팔레트, 주소에 남는 검색·필터를 구현했습니다.
+- 본문 바로가기·초점 관리·동작 줄이기를 지원하고, GitHub Actions로 린트·빌드 검사 후 자동 배포합니다.
+
+`React` `Vite` `CSS Modules` `Vanilla JS` `jQuery` `Vue` `GitHub Actions`
+
+[서비스](https://design-guide.minsangkwak.com/) · [소스](https://github.com/MinsangKwak/design-guide)
 
 <a id="대한민국-조간"></a>
 
