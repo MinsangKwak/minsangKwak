@@ -14,7 +14,6 @@
 | [A11y Lens](#a11y-lens) | 접근성 검수의 찾기·수정 요청·재검사 왕복 줄이기 | 명암비·규칙 검사와 수정 전후 대조, 검사 대상 코드 미실행, OpenAPI 문서와 서버 대조 테스트 |
 | [대한민국 조간](#대한민국-조간) | 출처를 확인하는 읽기 흐름과 발행 자동화 | PC·모바일 정보 배치, 데이터 검증·발행·복구, 검사 실패 원인 분석 |
 | [Spring MVC](#spring-mvc) | 접근성 UI로 요청·응답 비교 | 시맨틱 HTML·반응형 Grid, 레이블·오류 초점·상태 알림, 계약 테스트 |
-| [neighbo](#neighbo) | 접근성을 갖춘 입력·대화상자와 거래·채팅 | 공통 Field·Dialog, 오류·경로 초점, 명도 대비 검사, 실시간 복구 |
 | [moncamp](#moncamp) | 실사용 서비스의 성능·탐색 개선 | 접근성 공통 UI, 데이터·이미지 경량화, 이용 지표·회귀 검사·배포 확인 |
 
 <a id="a11y-lens"></a>
@@ -64,22 +63,6 @@
 `Java 17` `Spring Boot` `Thymeleaf` `JUnit` `MockMvc` `Playwright`
 
 [웹 실습](https://spring-mvc-k14y.onrender.com/) · [API 문서](https://spring-mvc-k14y.onrender.com/java-swagger) · [소스](https://github.com/MinsangKwak/spring-mvc)
-
-<a id="neighbo"></a>
-
-### [neighbo](https://github.com/MinsangKwak/neighbo) · 접근성을 갖춘 입력·대화상자와 실시간 거래
-
-> **만든 이유** · 퍼블리싱과 프론트엔드에서 다뤄 온 화면을 서버와 데이터까지 연결해 보고 싶었습니다. '여러 사람이 동시에 요청하거나 연결이 끊겨도 화면이 현재 거래 상태를 제대로 보여줄 수 있을까?'를 고민하며 상품 등록부터 거래 완료까지 구현했습니다.
-
-상품 탐색부터 채팅 약속, 거래 내역까지 이어지는 동네 중고거래 서비스입니다.
-
-- 공통 Field가 레이블·도움말·오류를 연결하고, 첫 오류와 경로 이동 후 제목으로 초점을 안내합니다. 네이티브 Dialog와 상태 알림을 공통화했습니다.
-- 방별 메시지 번호로 순서·누락을 확인하고, 유니크 제약·행 잠금으로 중복 요청과 경합을 제어합니다.
-- 최종 CI에서 단위·통합·컴포넌트 571개와 E2E 19개가 통과했습니다.
-
-`Next.js` `React` `TypeScript` `TanStack Query` `Express` `PostgreSQL` `Prisma` `Socket.IO` `Zod`
-
-[서비스](https://neighbo-liart.vercel.app/) · [API 문서](https://neighbo-liart.vercel.app/node-swagger) · [소스](https://github.com/MinsangKwak/neighbo)
 
 <a id="moncamp"></a>
 
