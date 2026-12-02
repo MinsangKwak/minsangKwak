@@ -1,103 +1,102 @@
-# 곽민상 · Minsang Kwak
+# Minsang Kwak
 
-**곽민상의 개인 프로젝트입니다.**
+**Side projects by Minsang Kwak.**
 
-금융권에서 다뤄 온 접근성 검수와 화면 개발을 도구와 서비스로 옮기고, 서버·데이터·운영까지 연결해 봅니다.
-프로젝트별 상세 문서는 [노션 포트폴리오](https://kwakminsang.notion.site/overview)에 있고, 경력기술서는 요청 시 [이메일](mailto:minsangwork0821@gmail.com)로 보내 드립니다.
+I take the accessibility reviews and UI work I have done in finance and turn them into tools and services, connected all the way through server, data, and operations.
+Detailed write-ups are in my [Notion portfolio](https://kwakminsang.notion.site/overview). A full career description is available on request by [email](mailto:minsangwork0821@gmail.com).
 
 <br />
 
-## 개인 프로젝트
+## Side Projects
 
-| 프로젝트 | 집중한 과제 | 주요 구현 |
+| Project | Focus | Key work |
 | :-- | :-- | :-- |
-| [A11y Lens](#a11y-lens) | 접근성 검수의 찾기·수정 요청·재검사 왕복 줄이기 | 명암비·규칙 검사와 수정 전후 대조, 검사 대상 코드 미실행, OpenAPI 문서와 서버 대조 테스트 |
-| [Design Guide](#design-guide) | 같은 UI를 여러 구현 방식으로 비교하기 | 4가지 코드 전환, 테마·명령 팔레트·URL 상태, 접근성·CI 배포 |
-| [대한민국 조간](#대한민국-조간) | 출처를 확인하는 읽기 흐름과 발행 자동화 | PC·모바일 정보 배치, 데이터 검증·발행·복구, 검사 실패 원인 분석 |
-| [Spring MVC](#spring-mvc) | 접근성 UI로 요청·응답 비교 | 시맨틱 HTML·반응형 Grid, 레이블·오류 초점·상태 알림, 계약 테스트 |
-| [moncamp](#moncamp) | 실사용 서비스의 성능·탐색 개선 | 접근성 공통 UI, 데이터·이미지 경량화, 이용 지표·회귀 검사·배포 확인 |
+| [A11y Lens](#a11y-lens) | Cutting the find → request fix → recheck loop in accessibility reviews | Contrast and rule checks with before/after comparison, no script execution on inspected pages, server tested against its OpenAPI spec |
+| [Design Guide](#design-guide) | Comparing one UI across several implementations | Switch between 4 code versions, themes, command palette, URL state, accessibility, CI deploy |
+| [Korea Jogan](#korea-jogan) | A reading flow that shows sources, with automated publishing | PC and mobile layouts, data validation, publish and rollback, root-cause fix of a failing check |
+| [Spring MVC](#spring-mvc) | Comparing requests and responses through an accessible UI | Semantic HTML, responsive Grid, labels, error focus, status announcements, contract tests |
+| [moncamp](#moncamp) | Performance and navigation of a live service | Accessible shared UI, lighter data and images, usage metrics, regression checks, deploy verification |
 
 <a id="a11y-lens"></a>
 
-### [A11y Lens](https://a11y-lens.minsangkwak.com/) · 접근성 검수의 왕복을 줄이는 웹 검사 도구
+### [A11y Lens](https://a11y-lens.minsangkwak.com/) · A web checker that shortens the accessibility review loop
 
-> **만든 이유** · 금융 화면과 외주 산출물을 검수할 때마다 문제 위치 확인, 수정 요청, 재검사를 손으로 반복했습니다. 이 왕복을 하나의 흐름으로 묶어 실무 경험을 제품으로 옮기고 싶었습니다.
+> **Why I built it** · Every time I reviewed finance screens or outsourced deliverables, I located issues, wrote fix requests, and rechecked them by hand. I wanted to turn that loop into one flow and bring my work experience into a product.
 
-납품받은 화면의 명암비·접근성 문제를 찾아 수정 요청서를 만들고, 수정본을 다시 검사해 같은 자리가 고쳐졌는지 대조합니다.
+It finds contrast and accessibility issues in delivered pages, generates a fix request, then rechecks the revised page to confirm the same spots were fixed.
 
-- 기준 미달 자리마다 선택자·측정값·기준과 추천색을 보여 주고, 수정본은 개선 확인·계속 확인·신규 발견으로 나눕니다. 판정 엔진은 TypeScript로 만들어 웹과 명령줄 도구가 함께 씁니다.
-- 검사 대상 문서는 샌드박스 프레임에서 해석하고 스크립트를 실행하지 않습니다. 서버 API는 OpenAPI 3.1로 문서화하고 문서와 서버가 어긋나면 실패하는 테스트로 대조합니다.
-- 2026.11.30 기준 웹 테스트 188건이 통과했습니다. 12월 둘째 주 정식 공개를 목표로 다듬고 있습니다.
+- For each failure it shows the selector, measured value, required value, and a suggested color. Rechecks are grouped into fixed, still failing, and new. The rule engine is written in TypeScript and shared by the web app and the CLI.
+- Inspected documents are parsed in a sandboxed frame and their scripts never run. The server API is documented in OpenAPI 3.1, and tests fail when the spec and the server disagree.
+- As of 2026.11.30, 188 web tests pass. Public launch is planned for the second week of December.
 
 `TypeScript` `axe-core` `Cloudflare Workers` `Supabase` `OpenAPI 3.1` `Playwright`
 
-[서비스](https://a11y-lens.minsangkwak.com/) · [만든 방식](https://a11y-lens.minsangkwak.com/about/) · [API 문서](https://a11y-lens.minsangkwak.com/developers/) · 소스는 공개 준비 중
+[Service](https://a11y-lens.minsangkwak.com/) · [How it's built](https://a11y-lens.minsangkwak.com/about/) · [API docs](https://a11y-lens.minsangkwak.com/developers/) · Source coming soon
 
 <a id="design-guide"></a>
 
-### [Design Guide](https://design-guide.minsangkwak.com/) · 한 컴포넌트를 네 가지 코드로 보여 주는 UI 가이드
+### [Design Guide](https://design-guide.minsangkwak.com/) · A UI guide that shows each component in four implementations
 
-> **만든 이유** · 금융 화면을 퍼블리싱하며 같은 UI를 jQuery·Vanilla JS·React로 여러 번 다시 만들었습니다. 실무에서 참고용으로 쓰던 구현을 한곳에 모아, 화면과 코드를 나란히 비교할 수 있게 공개했습니다.
+> **Why I built it** · While building finance screens, I rebuilt the same UI in jQuery, Vanilla JS, and React many times. I gathered the implementations I used as references at work in one place and published them so the UI and code can be compared side by side.
 
-자주 쓰는 UI 컴포넌트 14종을 화면과 4가지 코드로 정리한 디자인 가이드입니다.
+A design guide of 14 common UI components, each shown with its rendered UI and four code versions.
 
-- 컴포넌트마다 React·Vanilla JS·jQuery·Vue 코드를 전환해 비교하고 바로 복사할 수 있습니다.
-- 라이트·다크 테마, ⌘K 명령 팔레트, 주소에 남는 검색·필터를 구현했습니다.
-- 본문 바로가기·초점 관리·동작 줄이기를 지원하고, GitHub Actions로 린트·빌드 검사 후 자동 배포합니다.
+- Switch between React, Vanilla JS, jQuery, and Vue code for each component, and copy it directly.
+- Light and dark themes, a ⌘K command palette, and search and filters kept in the URL.
+- Skip link, focus management, and reduced motion support. GitHub Actions runs lint and build checks, then deploys.
 
 `React` `Vite` `CSS Modules` `Vanilla JS` `jQuery` `Vue` `GitHub Actions`
 
-[서비스](https://design-guide.minsangkwak.com/) · [소스](https://github.com/MinsangKwak/design-guide)
+[Service](https://design-guide.minsangkwak.com/) · [Source](https://github.com/MinsangKwak/design-guide)
 
-<a id="대한민국-조간"></a>
+<a id="korea-jogan"></a>
 
-### [대한민국 조간](https://github.com/MinsangKwak/korea-jogan) · 출처까지 읽히는 데이터 신문과 발행 자동화
+### [Korea Jogan](https://github.com/MinsangKwak/korea-jogan) · A data newspaper that shows its sources, with automated publishing
 
-> **만든 이유** · 정치 뉴스에는 '파기환송'처럼 뜻을 알아도 실제 사건에서 무엇을 의미하는지 알기 어려운 말이 나옵니다. 낯선 질문에 한 문장으로 답하고, 그 답의 근거인 기사와 판결문까지 독자가 직접 찾아갈 수 있는 신문을 제 손으로 만들고자 했습니다.
+> **Why I built it** · Political news uses terms like "remanded for retrial" that are hard to apply to a real case even when you know the definition. I wanted a newspaper that answers such questions in one sentence and lets readers follow the answer back to the original articles and court rulings.
 
-정치·법률 용어를 질문과 답으로 풀고, 기사·판결문 원문까지 확인하도록 만든 신문입니다.
+A newspaper that explains political and legal terms as questions and answers, linking to the original articles and rulings.
 
-- 프레임워크 없이 HTML·CSS·Vanilla JavaScript로 PC 1,600px 지면과 모바일 요약 배치를 구현했습니다. 키보드 조작·초점 복귀·자동 넘김 일시정지를 지원합니다.
-- Python 검증과 정적 HTML 생성, GitHub Actions 배포를 연결하고, 오늘 호 누락·검사 실패·브랜치 충돌 시에는 공개를 중단합니다.
-- 로컬에서는 통과한 브라우저 검사가 main에서 실패했을 때, ResizeObserver 이후 requestAnimationFrame 갱신 전에 측정하던 문제를 찾아 대기 조건을 보완했습니다.
+- Built without a framework in HTML, CSS, and Vanilla JavaScript: a 1,600px PC front page and a condensed mobile layout. Supports keyboard control, focus return, and pausing auto-rotation.
+- Connects Python validation, static HTML generation, and GitHub Actions deployment. Publishing stops when today's issue is missing, a check fails, or a branch conflicts.
+- A browser check that passed locally failed on main. I traced it to measuring after ResizeObserver but before the requestAnimationFrame update, and fixed the wait condition.
 
 `HTML` `CSS` `Vanilla JS` `Python` `SQLite` `Playwright` `GitHub Actions`
 
-[서비스](https://korea-jogan.com/) · [소스](https://github.com/MinsangKwak/korea-jogan)
+[Service](https://korea-jogan.com/) · [Source](https://github.com/MinsangKwak/korea-jogan)
 
 <a id="spring-mvc"></a>
 
-### [Spring MVC](https://github.com/MinsangKwak/spring-mvc) · 요청·검증·응답을 비교하는 웹 실습
+### [Spring MVC](https://github.com/MinsangKwak/spring-mvc) · A web lab comparing request, validation, and response
 
-> **만든 이유** · 프론트엔드에서 API를 연결할 때, 보낸 값이 서버에서 어떻게 읽히고 어떤 오류로 돌아오는지 직접 확인하고 싶었습니다. 특히 '같은 잘못된 입력인데 요청 형식에 따라 왜 응답이 다를까?'를 비교하는 데 집중했습니다.
+> **Why I built it** · When connecting APIs on the frontend, I wanted to see how the server reads what I send and what errors come back. I focused on one question: why does the same invalid input get a different response depending on the request format?
 
-같은 값을 경로·쿼리·폼·JSON으로 보내며 정상·오류 응답의 차이를 비교합니다.
+Send the same value as a path, query, form, or JSON, and compare the normal and error responses.
 
-- 바로가기·제목·main 구조와 네이티브 입력을 쓰고, 서버 검증 실패 시 첫 오류로 초점을 옮기며 처리 상태를 알립니다.
-- 요청 바인딩 6종·HTTP 메서드 4종과 공통 오류 응답을 구성했습니다. 같은 잘못된 입력이 `@RequestParam`과 `@ModelAttribute`에서 다르게 처리되는 규칙을 계약 테스트로 고정했습니다.
-- 최종 CI에서 Java 테스트 53개, Playwright 브라우저 흐름, 512 MB Docker 실행 검사가 통과했습니다.
+- Uses a skip link, headings, a main landmark, and native inputs. On a server validation error, focus moves to the first error and the status is announced.
+- Covers 6 request binding types, 4 HTTP methods, and a shared error response. Contract tests pin down how the same invalid input is handled differently by `@RequestParam` and `@ModelAttribute`.
+- The final CI run passed 53 Java tests, Playwright browser flows, and a 512 MB Docker run check.
 
 `Java 17` `Spring Boot` `Thymeleaf` `JUnit` `MockMvc` `Playwright`
 
-[웹 실습](https://spring-mvc-k14y.onrender.com/) · [API 문서](https://spring-mvc-k14y.onrender.com/java-swagger) · [소스](https://github.com/MinsangKwak/spring-mvc)
+[Web lab](https://spring-mvc-k14y.onrender.com/) · [API docs](https://spring-mvc-k14y.onrender.com/java-swagger) · [Source](https://github.com/MinsangKwak/spring-mvc)
 
 <a id="moncamp"></a>
 
-### [moncamp](https://moncamp.kr/) · 기획부터 운영까지 맡은 실사용 서비스
+### [moncamp](https://moncamp.kr/) · A live service I run from planning to operations
 
-> **만든 이유** · 주변에서 포켓몬 GO 이야기를 자주 접하며 직접 만들어 보면 어떨까 하는 호기심으로 시작했습니다. 순위만 보여주는 데서 나아가 '지금 무엇을 잡고, 누구를 키우고, 어떤 팀을 준비할까?'에 답하고 싶었습니다.
+> **Why I built it** · I kept hearing about Pokémon GO around me and got curious about building something for it. I wanted to go beyond rankings and answer "What should I catch, who should I power up, and which team should I prepare right now?"
 
-포켓몬 GO의 정보 탐색을 후보 비교와 배틀 준비로 연결하는 개인 운영 서비스입니다. 기획·디자인·퍼블리싱부터 프론트엔드·API·배포·운영까지 맡았습니다.
+A service I run that connects Pokémon GO lookups to comparing candidates and preparing for battles. I handle planning, design, and markup through frontend, API, deployment, and operations.
 
-<img src="assets/moncamp-versions.svg" width="100%" alt="moncamp 버전 이력: 9/3 v2 저장소 재시작, 9/11 v3 디자인 시스템, 9/14 서비스명·도메인, 9/17 v4 React·TypeScript 전환, 9/23 v5 Next.js·서버·DB, 10/15 Cloudflare Pages 이전, 10/17 v6 디자인 개편, 11/1 v7 새 디자인 출시, 11/25 API Cloudflare Worker 이전, 11/26 카카오 로그인. 88일, 커밋 1,236개, PR 336건">
+<img src="assets/moncamp-versions.svg" width="100%" alt="moncamp version history: 9/3 v2 repo restart, 9/11 v3 design system, 9/14 service name and domain, 9/17 v4 React and TypeScript, 9/23 v5 Next.js, server, and DB, 10/15 move to Cloudflare Pages, 10/17 v6 redesign, 11/1 v7 new design launch, 11/25 API moved to Cloudflare Worker, 11/26 Kakao login. 88 days, 1,236 commits, 336 PRs">
 
-<img src="assets/moncamp-growth.svg" width="100%" alt="moncamp 화면 조회 누적 15,275회(9/24~11/29, 한국 접속, 자체 집계). 하루 최고 625회(11/18), 하루 평균 228회">
+<img src="assets/moncamp-growth.svg" width="100%" alt="moncamp cumulative page views 15,275 (9/24 to 11/29, Korea traffic, self-collected). Daily peak 625 (11/18), daily average 228">
 
-
-- 시맨틱 HTML과 입력 레이블, 검색의 방향키·Enter, 모달의 Escape·초점 복귀를 공통 규칙으로 구현했습니다. 라이트·다크 토큰과 반응형 배치로 긴 이름·작은 화면·표의 가독성을 다뤘습니다.
-- 성능 진단으로 대상을 정해 보스판 데이터를 약 160KB → 28KB, 홈 이미지 3장을 약 444KB → 90KB로 줄였습니다.
-- 주간 활성 사용자가 524명(10/26~11/01)에서 1,057명(11/16~22, GA4)으로 늘었습니다.
+- Shared rules for semantic HTML, input labels, arrow keys and Enter in search, and Escape and focus return in modals. Light and dark tokens and responsive layouts handle long names, small screens, and table readability.
+- Used performance diagnostics to pick targets: raid boss data cut from about 160KB to 28KB, and three home images from about 444KB to 90KB.
+- Weekly active users grew from 524 (10/26 to 11/01) to 1,057 (11/16 to 11/22, GA4).
 
 `React` `Next.js` `TypeScript` `TanStack Query` `Zustand` `Fastify` `PostgreSQL`
 
-[서비스](https://moncamp.kr/) · 소스는 비공개, [이메일](mailto:minsangwork0821@gmail.com)로 열람 요청
+[Service](https://moncamp.kr/) · Source is private, request access by [email](mailto:minsangwork0821@gmail.com)
