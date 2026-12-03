@@ -47,7 +47,7 @@ A design guide of 14 common UI components, each shown with its rendered UI and f
 
 `React` `Vite` `CSS Modules` `Vanilla JS` `jQuery` `Vue` `GitHub Actions`
 
-[Service](https://design-guide.minsangkwak.com/) · [Source](https://github.com/MinsangKwak/design-guide)
+[Service](https://design-guide.minsangkwak.com/) · Source private
 
 <a id="korea-jogan"></a>
 
