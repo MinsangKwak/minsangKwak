@@ -23,7 +23,7 @@ I'm on the UX/UI team at KFTC (Korea Financial Telecommunications & Clearings In
 | Project | What it proves |
 | :-- | :-- |
 | [A11y Lens](#a11y-lens) | An accessibility review loop (find → request fix → recheck) turned into a live product |
-| [Design Guide](#design-guide) | 36 component standards whose CSS kit runs three live sites |
+| [Design Guide](#design-guide) | 37 component standards whose CSS kit runs three live sites |
 | [Korea Jogan](#korea-jogan) | A no-framework daily newspaper with automated, fail-safe publishing |
 | [moncamp](#moncamp) | A service I run alone: 524 → 1,057 weekly active users |
 | [Spring MVC](#spring-mvc) | How the server reads what the frontend sends, pinned by contract tests |
@@ -48,7 +48,7 @@ Finds contrast and accessibility issues in delivered screens, writes the fix req
 
 At work, agreeing on when to use a pattern and how to keep it accessible was harder than writing the code. So the rules became the source of the components my sites actually use: change a value once and every site follows.
 
-- 36 components, each with when to use it, when to switch, common mistakes, a props/states/keyboard/ARIA spec and a live WAI-ARIA demo.
+- 37 components, each with when to use it, when to switch, common mistakes, a props/states/keyboard/ARIA spec and a live WAI-ARIA demo.
 - Code in React, Vanilla JS, jQuery and Vue. Forced states, color-blindness simulation, 200% zoom, RTL and a screen reader preview.
 - Its CSS kit (`tokens.css`, `components.css`) runs [minsangkwak.com](https://minsangkwak.com/), A11y Lens and Korea Jogan. Surfaces go through material tokens, so the same CSS renders two themes.
 - Every PR runs Playwright E2E and axe-core on every page in 2 themes × 2 modes, and one violation blocks it.
