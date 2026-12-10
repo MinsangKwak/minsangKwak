@@ -54,7 +54,7 @@ At work, agreeing on when to use a pattern and how to keep it accessible was har
 - Every PR runs Playwright E2E and axe-core on every page in 2 themes × 2 modes, and one violation blocks it.
 
 <sub>`React` `Vite` `CSS Modules` `Tailwind v4` `Playwright` `axe-core` `GitHub Actions`</sub><br />
-[Service](https://design-guide.minsangkwak.com/) · [Write-up](https://minsangkwak.com/projects/design-guide.html) · Source private
+[Service](https://design-guide.minsangkwak.com/) · [Write-up](https://minsangkwak.com/projects/design-guide.html) · Source private, access on request by [email](mailto:minsangwork0821@gmail.com)
 
 <a id="korea-jogan"></a>
 
