@@ -60,7 +60,7 @@ At work, agreeing on when to use a pattern and how to keep it accessible was har
 
 ### [Korea Jogan](https://korea-jogan.com/) · A data newspaper you can trace to the source
 
-A morning paper of IT and general news cards. Answers on political and legal terms link to the articles and rulings behind them, so readers can check for themselves.
+A morning paper of IT and general news cards. Answers on legal terms link to the articles and rulings behind them, so readers can check for themselves.
 
 - No framework: card pages and an admin screen in HTML, CSS and Vanilla JS on the Design Guide kit, with a self-hosted serif subset of 2,350 Hangul syllables.
 - Python validation, static HTML generation and GitHub Actions deploy. Publishing stops on a missing issue, a failed check or a branch conflict.
