@@ -26,7 +26,6 @@ I'm on the UX/UI team at KFTC (Korea Financial Telecommunications & Clearings In
 | [Design Guide](#design-guide) | 37 component standards whose CSS kit runs three live sites |
 | [Korea Jogan](#korea-jogan) | A no-framework daily newspaper with automated, fail-safe publishing |
 | [moncamp](#moncamp) | A service I run alone: 524 → 1,057 weekly active users |
-| [Spring MVC](#spring-mvc) | How the server reads what the frontend sends, pinned by contract tests |
 
 <a id="a11y-lens"></a>
 
@@ -86,16 +85,3 @@ Pokémon GO lookups connected to candidate comparison and battle prep: what to c
 
 <sub>`React` `Next.js` `TypeScript` `TanStack Query` `Zustand` `Fastify` `PostgreSQL`</sub><br />
 [Service](https://moncamp.kr/) · [Write-up](https://minsangkwak.com/projects/moncamp.html) · Source private, access on request by [email](mailto:minsangwork0821@gmail.com)
-
-<a id="spring-mvc"></a>
-
-### [Spring MVC](https://github.com/MinsangKwak/spring-mvc) · Comparing request, validation and response
-
-Send the same value as path, query, form or JSON and compare how the server's normal and error responses differ.
-
-- 6 binding types and 4 HTTP methods from an accessible page; on a validation error, focus moves to the first error and the status is announced.
-- A contract test pins how the same invalid input behaves under `@RequestParam` and `@ModelAttribute`.
-- Final CI: 53 Java tests, Playwright browser flows and a 512 MB Docker run check.
-
-<sub>`Java 17` `Spring Boot` `Thymeleaf` `JUnit` `MockMvc` `Playwright`</sub><br />
-[Web lab](https://spring-mvc-k14y.onrender.com/) · [API docs](https://spring-mvc-k14y.onrender.com/java-swagger) · [Source](https://github.com/MinsangKwak/spring-mvc)
