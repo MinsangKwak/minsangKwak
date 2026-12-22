@@ -37,7 +37,7 @@ Finds contrast and accessibility issues in delivered screens, writes the fix req
 - Text on translucent glass can't be scored by the scan engine, so I measure it against the real pixels behind it: lowest 5.02:1 across 40 screens.
 - Every failure shows its selector, measured value, criterion and a suggested color. One TypeScript rule engine serves the web app and the CLI.
 - Inspected documents are parsed in a sandboxed frame and their scripts never run. Public URL inspection has SSRF safeguards.
-- The API is documented in OpenAPI 3.1, and a test fails when the spec and the server disagree. 275 web tests pass (Dec 9, 2026).
+- The API is documented in OpenAPI 3.1, and a test fails when the spec and the server disagree. 287 web tests pass (Dec 22, 2026).
 
 <sub>`TypeScript` `axe-core` `Cloudflare Workers` `Supabase` `OpenAPI 3.1` `Playwright`</sub><br />
 [Service](https://a11y-lens.minsangkwak.com/) · [Write-up](https://minsangkwak.com/projects/a11y-lens.html) · [API docs](https://a11y-lens.minsangkwak.com/developers/) · [Source](https://github.com/MinsangKwak/a11y-lens)
