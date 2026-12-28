@@ -23,7 +23,7 @@ I'm on the UX/UI team at KFTC (Korea Financial Telecommunications & Clearings In
 | Project | What it proves |
 | :-- | :-- |
 | [A11y Lens](#a11y-lens) | My manual accessibility review loop, turned into a live product |
-| [Design Guide](#design-guide) | 37 component standards whose CSS kit runs three live sites |
+| [Design Guide](#design-guide) | 37 component standards whose CSS kit runs two live sites |
 | [Korea Jogan](#korea-jogan) | A daily newspaper with automated, fail-safe publishing |
 | [moncamp](#moncamp) | A growing live service, planned, built and run alone |
 
@@ -50,7 +50,7 @@ At work, agreeing on when to use a pattern and how to keep it accessible was har
 
 - Each component covers when to use it, when to switch, common mistakes, a props/states/keyboard/ARIA spec and a live WAI-ARIA demo.
 - Code in React, Vanilla JS, jQuery and Vue. Forced states, color-blindness simulation, 200% zoom, RTL and a screen reader preview.
-- Its CSS kit (`tokens.css`, `components.css`) runs [minsangkwak.com](https://minsangkwak.com/), A11y Lens and Korea Jogan. Surfaces go through material tokens, so the same CSS renders two themes.
+- Its CSS kit (`tokens.css`, `components.css`) runs [minsangkwak.com](https://minsangkwak.com/) and A11y Lens. Surfaces go through material tokens, so the same CSS renders two themes.
 - Every PR runs Playwright E2E and axe-core on every page in 2 themes × 2 modes, and one violation blocks it.
 
 <sub>`React` `Vite` `CSS Modules` `Tailwind v4` `Playwright` `axe-core` `GitHub Actions`</sub><br />
@@ -60,9 +60,9 @@ At work, agreeing on when to use a pattern and how to keep it accessible was har
 
 ### [Korea Jogan](https://korea-jogan.com/) · A data newspaper you can trace to the source
 
-A morning paper of IT and general news cards. Answers on legal terms link to the articles and rulings behind them, so readers can check for themselves.
+A morning paper of IT and general news. Answers on legal terms link to the articles and rulings behind them, so readers can check for themselves.
 
-- No framework: card pages and an admin screen in HTML, CSS and Vanilla JS on the Design Guide kit, with a self-hosted serif subset of 2,350 Hangul syllables.
+- No framework: HTML, CSS and Vanilla JS. The Dec 28 redesign sets hierarchy with ink tones, rules and type, and builds the body as HTML at publish time: home LCP 7.8 s → 3.1 s, CLS 0.38 → 0 (mobile, slow network).
 - Python validation, static HTML generation and GitHub Actions deploy. Publishing stops on a missing issue, a failed check or a branch conflict.
 - Kakao sign-in tracking requests, one vote per person, on the Workers and D1 free tier. The server keeps only an HMAC of the account ID.
 - A browser check passed locally but failed on main. Cause: measuring after ResizeObserver but before the requestAnimationFrame update. Fixed the wait condition.
